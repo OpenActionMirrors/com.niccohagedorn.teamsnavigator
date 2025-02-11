@@ -1,0 +1,95 @@
+{
+	"Name": "TeamsNavigator",
+	"Version": "0.2.0.0",
+	"Author": "niccohagedorn",
+	"Actions": [
+		{
+			"Name": "Open Chat",
+			"UUID": "com.niccohagedorn.teamsnavigator.openchat",
+			"Icon": "imgs/actions/openchat/chat_white",
+			"Tooltip": "Open a chat with a person",
+			"PropertyInspectorPath": "ui/openchat.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/openchat/openchat",
+					"TitleAlignment": "middle"
+				}
+			]
+		},
+		{
+			"Name": "Open Channel",
+			"UUID": "com.niccohagedorn.teamsnavigator.openchannel",
+			"Icon": "imgs/actions/openchannel/channel_white",
+			"Tooltip": "open a specific channel in teams.",
+			"PropertyInspectorPath": "ui/openchannel.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/openchannel/openchannel",
+					"TitleAlignment": "middle"
+				}
+			]
+		},
+		{
+			"Name": "Start Call",
+			"UUID": "com.niccohagedorn.teamsnavigator.startcall",
+			"Icon": "imgs/actions/startcall/call_white",
+			"Tooltip": "open a specific channel in teams.",
+			"PropertyInspectorPath": "ui/startcall.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/startcall/startcall",
+					"TitleAlignment": "middle"
+				}
+			]
+		},
+		{
+			"Name": "Schedule Meeting",
+			"UUID": "com.niccohagedorn.teamsnavigator.schedulemeeting",
+			"Icon": "imgs/actions/schedulemeeting/meeting_white",
+			"Tooltip": "schedule a meeting with specific attendees",
+			"PropertyInspectorPath": "ui/schedulemeeting.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/schedulemeeting/meeting",
+					"TitleAlignment": "middle"
+				}
+			]
+		}
+	],
+	"Category": "TeamsNavigator",
+	"CategoryIcon": "imgs/teams_white",
+	"CodePath": "bin/plugin.js",
+	"Description": "This plugin will help to quickly navigate teams",
+	"Icon": "imgs/plugin/marketplace",
+	"SDKVersion": 2,
+	"Software": {
+		"MinimumVersion": "6.8"
+	},
+	"OS": [
+		{
+			"Platform": "mac",
+			"MinimumVersion": "13"
+		},
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "20",
+		"Debug": "enabled"
+	},
+	"UUID": "com.niccohagedorn.teamsnavigator"
+}
